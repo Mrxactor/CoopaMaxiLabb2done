@@ -160,7 +160,7 @@ namespace CoopaMaxi
                         }
                         else
                         {
-                            Console.WriteLine("Invalid product choice");
+                            Console.WriteLine("Invalid product pick");
                         }
                         break;
 
